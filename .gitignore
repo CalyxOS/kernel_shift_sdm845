@@ -68,6 +68,7 @@ Module.symvers
 #
 !.gitignore
 !.gitreview
+!.gitupstream*
 !.mailmap
 !.cocciconfig
 
