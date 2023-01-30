@@ -1,0 +1,5 @@
+[gerrit]
+host=review.calyxos.org
+port=29418
+project=CalyxOS/kernel_shift_sdm845
+defaultbranch=android14
